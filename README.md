@@ -13,7 +13,7 @@ PC・iPhone・Android のブラウザで動きます。一度開いて、設定�
 | 素材 | 出所 | 条件 |
 |---|---|---|
 | 地図（`worlds/`） | Overture Maps 2026-12-16.0（OpenStreetMap を含む）を加工 | © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Overture Maps Foundation。加工後のデータも [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
-| 人の体 | MakeHuman の素体 | CC0 |
+| 人の体・肌・目・まゆ・髪・服・靴 | MakeHuman の素体と標準素材、コミュニティー素材集（suits01・dress01・hair01）。npm の `ara3d-data` 1.4.0 から取り出し、色替え・ロゴ消し・簡略化をした。作者: Data Collection AB, Joel Palmius, Jonas Hauquier, Margaret Toigo, Elvaerwyn, culturalibre, RehmanPolanski ほか | CC0 1.0 |
 | 歩く・走る・跳ぶ動き | CMU Graphics Lab Motion Capture Database (mocap.cs.cmu.edu) | 利用自由 |
 | three.js | https://threejs.org | MIT（`licenses/three.txt`） |
 | Rapier | https://rapier.rs | Apache-2.0（`licenses/rapier.txt`） |
